@@ -22,3 +22,7 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Nenhum arquivo .env pode ser versionado (inclui .env.example)
+.env
+.env.*
